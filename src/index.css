@@ -122,6 +122,10 @@ section.word > span {
   border-bottom: 1px solid #f9f4da;
 }
 
+section.word > span.missed-letter{
+  color: #ec5d49;
+}
+
 section.keyboard{
   display: flex;
   flex-wrap: wrap;
@@ -145,6 +149,11 @@ section.keyboard > button.correct{
 
 section.keyboard > button.wrong{
   background-color: #ec5d49;
+}
+
+section.keyboard > button:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
 }
 
 .game {
@@ -171,6 +180,18 @@ section.keyboard > button.wrong{
 .game:active {
     transform: translateY(2px);
     box-shadow: none;
+}
+
+.sr-only{
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: normal;
+  border: 0;
 }
 
 
